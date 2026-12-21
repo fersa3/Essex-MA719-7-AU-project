@@ -14,6 +14,6 @@ The analysis answers the question: "On 12 December 2026, which GB electric regio
 
 
 ## Main finding
-There are 9 regions that have at least one "high" or "very high" carbon intensity index forcasted on 12 December 2026. Those regions are Yorkshire, South Wales, West Midlands, East Midlands, East England, South West England, South England, London and South East England.
+There are 9 regions that have at least one "high" or "very high" carbon intensity index forecast on 12 December 2026. Those regions are Yorkshire, South Wales, West Midlands, East Midlands, East England, South West England, South England, London and South East England.
 
 Only 4 of those regions also have hours with "low" or "very low" carbon intensity index. The number of low carbon intensity emissions for these four regions are 5.5 hours for Yorkshire, 4.5 hours for West Midlands, 1 hour for East Midlands and 3.5 hours for East England. 
