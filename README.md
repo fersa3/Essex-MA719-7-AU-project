@@ -10,7 +10,7 @@ The analysis answers the question: "On 12 December 2026, which GB electric regio
 <li><b>MA719_7_AU_project.ipynb:</b> Main notebook containing the data fetch, exploration, cleaning, analysis, testing and chart. </li>
 <li><b>carbon_intensity.json:</b> Saved JSON file with the raw data fetched from the Carbon Intensity API. </li>
 <li><b>carbon_intensity_functions.py:</b> Two functions I created for the analysis. Created and used in the main notebook. </li>
-<li><b>test_functions.py</b> Pytests for those functions. </li>
+<li><b>test_functions.py:</b> Pytests tests for those functions. </li>
 
 
 ## Main finding
